@@ -23,6 +23,6 @@ I'm a Computer Science major concentrating in **Software Development**. I enjoy 
 - Gain hands-on experience through **internships** and collaborative development
 
 ### ⚡ Fun Fact
-When I’m not coding, I love reading, sharing motivational content, and exploring how creativity and logic intersect in software.
+When I’m not programming, I love reading, billiards, and exercising my creative skills with art and game dev.
 
 ---
