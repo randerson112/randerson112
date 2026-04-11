@@ -2,6 +2,9 @@
 
 I'm a Computer Science major concentrating in **Software Development**. I enjoy creating complex systems and exploring how technology works on a deeper level — from building small applications to experimenting with my own **2D physics engine**, **custom CLI tools**, and **games**.
 
+### Need a Custom Tool?
+If you need a custom CLI tool, build system, or developer utility built in C/C++ feel free to check out my Fiverr gig or reach out directly at ryanandersont112@gmail.com
+
 ### 🧠 What I'm Learning
 - Advanced **C++** concepts and clean code design
 - **Graphics Programming** with **OpenGL** and how GPUs work
